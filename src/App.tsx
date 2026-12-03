@@ -1,4 +1,5 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { RoyalCurtainReveal } from './components/RoyalCurtainReveal';
@@ -73,6 +74,7 @@ export const App: React.FC = () => {
           <Chapter10Finale onRestart={() => scrollToChapter('chapter-1')} />
         </div>
       </main>
+      <Analytics />
     </div>
   );
 };
