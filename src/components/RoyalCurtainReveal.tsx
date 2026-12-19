@@ -295,9 +295,9 @@ export const RoyalCurtainReveal: React.FC<RoyalCurtainProps> = ({ onRevealed }) 
             </span>
           </div>
 
-          {/* DIVYA'S HERO IMAGE (~35% UI Area with Ornate Royal Gold Arch Frame) */}
+          {/* HERO IMAGE ARCH FRAME */}
           <div className="relative my-2 w-[215px] sm:w-[240px] h-[265px] sm:h-[295px] rounded-t-full rounded-b-2xl border-4 border-amber-300 shadow-[0_12px_35px_rgba(0,0,0,0.8),0_0_25px_rgba(251,191,36,0.45)] overflow-hidden select-none bg-[#1a0524]">
-            {/* Divya's Real Photo Perfectly Adjusted to Frame */}
+            {/* Ornate Royal Arch Image */}
             <img
               src={curtainIntro.heroImage}
               alt={birthdayData.recipientName}

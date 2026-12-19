@@ -194,14 +194,14 @@ export const Chapter05Memories: React.FC<ChapterProps> = ({ onNext }) => {
         </p>
       </div>
 
-      {/* SCRAPBOOK POLAROID GALLERY LAYOUT (Staggered Animation Flight on Scroll) */}
+      {/* SCRAPBOOK POLAROID GALLERY LAYOUT */}
       <div className="relative z-20 w-full max-w-[370px] sm:max-w-[400px] h-[460px] my-auto">
-        {/* Polaroid 1 (Top-Right: Childhood / Sunrise) */}
+        {/* Polaroid 1 (Top-Right) */}
         <div
           ref={polaroid1Ref}
           onClick={() => handleOpenPhoto(birthdayData.chapter05.memories[0])}
           className="absolute top-2 right-1 sm:right-4 w-[165px] sm:w-[175px] bg-white p-2.5 pb-5 rounded-sm shadow-[0_14px_32px_rgba(0,0,0,0.65)] cursor-pointer group hover:scale-105 active:scale-95 transition-all duration-300 z-10"
-          title="View Sunrise Memory"
+          title="View Celebration Memory"
         >
           {/* Realistic Washi Tape across top-center */}
           <div className="absolute -top-3 left-1/2 -translate-x-1/2 w-16 h-5 bg-amber-100/75 border-y border-amber-200/60 shadow-xs backdrop-blur-xs rotate-[-3deg] z-20 pointer-events-none" />
@@ -209,7 +209,7 @@ export const Chapter05Memories: React.FC<ChapterProps> = ({ onNext }) => {
           {/* Photo Frame */}
           <div className="relative w-full aspect-square overflow-hidden bg-neutral-900 rounded-xs">
             <img
-              src="/images/polaroid-1.jpg"
+              src={birthdayData.chapter05.memories[0].image}
               alt="Memory 1"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
             />
@@ -221,12 +221,12 @@ export const Chapter05Memories: React.FC<ChapterProps> = ({ onNext }) => {
           </div>
         </div>
 
-        {/* Polaroid 2 (Middle-Left: Brother & Sister smiling together) */}
+        {/* Polaroid 2 (Middle-Left) */}
         <div
           ref={polaroid2Ref}
           onClick={() => handleOpenPhoto(birthdayData.chapter05.memories[1])}
           className="absolute top-[140px] left-1 sm:left-3 w-[175px] sm:w-[185px] bg-white p-2.5 pb-5 rounded-sm shadow-[0_18px_38px_rgba(0,0,0,0.7)] cursor-pointer group hover:scale-105 active:scale-95 transition-all duration-300 z-20"
-          title="View Brother & Sister Memory"
+          title="View Blossoms Memory"
         >
           {/* Realistic Washi Tape across top-left */}
           <div className="absolute -top-3 left-3 w-16 h-5 bg-pink-100/80 border-y border-pink-200/60 shadow-xs backdrop-blur-xs rotate-[8deg] z-20 pointer-events-none" />
@@ -234,7 +234,7 @@ export const Chapter05Memories: React.FC<ChapterProps> = ({ onNext }) => {
           {/* Photo Frame */}
           <div className="relative w-full aspect-square overflow-hidden bg-neutral-900 rounded-xs">
             <img
-              src="/images/polaroid-2.jpg"
+              src={birthdayData.chapter05.memories[1].image}
               alt="Memory 2"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
             />
@@ -246,12 +246,12 @@ export const Chapter05Memories: React.FC<ChapterProps> = ({ onNext }) => {
           </div>
         </div>
 
-        {/* Polaroid 3 (Bottom-Right: Beach Sunset Silhouette) */}
+        {/* Polaroid 3 (Bottom-Right) */}
         <div
           ref={polaroid3Ref}
           onClick={() => handleOpenPhoto(birthdayData.chapter05.memories[2])}
           className="absolute top-[270px] right-2 sm:right-5 w-[165px] sm:w-[175px] bg-white p-2.5 pb-5 rounded-sm shadow-[0_16px_35px_rgba(0,0,0,0.65)] cursor-pointer group hover:scale-105 active:scale-95 transition-all duration-300 z-15"
-          title="View Beach Memory"
+          title="View Sunset Memory"
         >
           {/* Realistic Washi Tape across top-right */}
           <div className="absolute -top-3 right-3 w-16 h-5 bg-amber-100/75 border-y border-amber-200/60 shadow-xs backdrop-blur-xs rotate-[-5deg] z-20 pointer-events-none" />
@@ -259,7 +259,7 @@ export const Chapter05Memories: React.FC<ChapterProps> = ({ onNext }) => {
           {/* Photo Frame */}
           <div className="relative w-full aspect-square overflow-hidden bg-neutral-900 rounded-xs">
             <img
-              src="/images/polaroid-3.jpg"
+              src={birthdayData.chapter05.memories[2].image}
               alt="Memory 3"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
             />

@@ -78,7 +78,6 @@ export interface BirthdayData {
     heading: string;
     subtitle: string;
     signature: string;
-    finalePhoto: string;
   };
 }
 
@@ -94,7 +93,7 @@ export const birthdayData: BirthdayData = {
     greeting: "Happy Birthday,",
     recipient: "Divya! ♡",
     subtitle: "A Magical Celebration Made Just For You",
-    heroImage: "/images/divya-hero.jpg",
+    heroImage: "/images/hero-dummy.jpg",
     buttonText: "Tap To Open The Royal Curtains ✨",
   },
 
@@ -141,7 +140,7 @@ export const birthdayData: BirthdayData = {
     memories: [
       {
         id: "mem-1",
-        image: "/images/polaroid-1.jpg",
+        image: "/images/memory-dummy-1.jpg",
         title: "Celebrations & Pure Joy ♡",
         caption: "Festive smiles, sparkling lights, and celebrating every special milestone together.",
         tag: "Moment 01",
@@ -149,7 +148,7 @@ export const birthdayData: BirthdayData = {
       },
       {
         id: "mem-2",
-        image: "/images/polaroid-2.jpg",
+        image: "/images/memory-dummy-2.jpg",
         title: "Always By Your Side ♡",
         caption: "Shared childhood laughs, warm comfort, and an unbreakable sibling bond.",
         tag: "Moment 02",
@@ -157,7 +156,7 @@ export const birthdayData: BirthdayData = {
       },
       {
         id: "mem-3",
-        image: "/images/polaroid-3.jpg",
+        image: "/images/memory-dummy-3.jpg",
         title: "Golden Smiles & Unforgettable Days ♡",
         caption: "The happiest candids and memories filled with laughter that never fades.",
         tag: "Moment 03",
@@ -235,6 +234,5 @@ export const birthdayData: BirthdayData = {
     heading: "Happy Birthday, Divya. ♡",
     subtitle: "Keep smiling, keep shining, and never stop being you.",
     signature: "With lots of love, Your Brother ♡",
-    finalePhoto: "/images/sunset-duo.jpg",
   },
 };
